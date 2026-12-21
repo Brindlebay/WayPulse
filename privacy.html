@@ -4,6 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Politique de confidentialité — WayPulse</title>
+<link rel="alternate" hreflang="fr" href="https://brindlebay.github.io/WayPulse/privacy.html">
+<link rel="alternate" hreflang="en" href="https://brindlebay.github.io/WayPulse/en/privacy.html">
+<link rel="alternate" hreflang="x-default" href="https://brindlebay.github.io/WayPulse/en/privacy.html">
 <style>
 :root { color-scheme: light dark; --bg: #f5f5f7; --card: #fff; --text: #1d1d1f; --muted: #6e6e73; --accent: #0a8f5a; }
 @media (prefers-color-scheme: dark) { :root { --bg: #000; --card: #1c1c1e; --text: #f5f5f7; --muted: #98989d; --accent: #3ee08f; } }
@@ -16,11 +19,12 @@ p { margin: 0 0 12px; }
 .card { background: var(--card); border-radius: 18px; padding: 20px 22px; margin: 20px 0; }
 .muted { color: var(--muted); font-size: 15px; }
 nav { display: flex; gap: 16px; margin-bottom: 24px; font-size: 15px; }
+nav .lang { margin-left: auto; }
 a { color: var(--accent); }
 </style>
 </head>
 <body><main>
-<nav><a href="index.html">Assistance</a></nav>
+<nav><a href="index.html">Assistance</a><a class="lang" href="en/privacy.html" hreflang="en" lang="en">English</a></nav>
 <h1>Politique de confidentialité</h1>
 <p class="muted">WayPulse — mise à jour du 12 décembre 2026 (app en développement)</p>
 <div class="card">
@@ -31,7 +35,7 @@ a { color: var(--accent); }
 <h2>Mouvement</h2><p>Pendant une séance, la montre (et l&#x27;iPhone dans WayPulse Lite) utilise les capteurs de mouvement (podomètre, baromètre) pour compter les pas, détecter les arrêts et mesurer le dénivelé. Rien ne quitte vos appareils.</p>
 <h2>Cartes</h2><p>La carte Apple (Plans) s&#x27;affiche avec réseau : Apple reçoit alors les demandes de carte de la zone affichée, comme pour toute app qui montre une carte Apple ; la recherche d&#x27;une ville ou d&#x27;un lieu passe aussi par Plans. Quand vous préparez une carte hors ligne (zone ou parcours), l&#x27;app télécharge la carte OpenStreetMap de cette zone auprès d&#x27;OpenFreeMap (service gratuit, servi par Cloudflare), qui voit votre adresse IP et la zone demandée, sans compte ni autre donnée. Pendant que la carte est affichée, l&#x27;app vérifie la connexion en chargeant la page de test d&#x27;Apple (captive.apple.com), sans aucune donnée personnelle.</p>
 <h2>Apple Watch et iPhone</h2><p>Les séances enregistrées sur la montre, les parcours, les cartes préparées, les entraînements prévus et les réglages d&#x27;écran passent directement entre votre iPhone et votre montre, sans serveur du développeur. Un petit journal technique (états de l&#x27;app, mémoire, batterie, sans position ni donnée de santé) reste sur vos appareils et n&#x27;est jamais envoyé.</p>
-<h2>WayPulse Studio et l&#x27;iPhone</h2><p>Pour associer l&#x27;iPhone à WayPulse Studio, l&#x27;iPhone lit avec sa caméra le code affiché par Studio ; l&#x27;image n&#x27;est pas gardée. Ensuite, les deux échangent directement sur votre réseau local (Wi-Fi), sans passer par Internet : l&#x27;iPhone envoie ses séances (résumé, fréquence cardiaque moyenne et maximale, tracé GPS, et la courbe de fréquence cardiaque de la séance, lue dans Apple Santé au moment de l&#x27;envoi) et les deux mettent à jour le calendrier (entraînements prévus, programmes). La connexion est chiffrée avec une clé propre à votre association, gardée dans le trousseau des deux appareils ; sans elle, aucun autre appareil ne peut se connecter. Sur l&#x27;iPhone, la courbe de fréquence cardiaque n&#x27;est pas copiée hors de Santé : elle est seulement jointe à l&#x27;envoi. Les séances reçues, avec cette courbe, sont gardées sur l&#x27;iPad ou le Mac (données de santé hors d&#x27;Apple Santé) ; retirer une séance de l&#x27;iPhone la retire aussi de Studio à la synchronisation suivante, et supprimer Studio efface tout ce qu&#x27;il a reçu.</p>
+<h2>WayPulse Studio et l&#x27;iPhone</h2><p>Pour associer l&#x27;iPhone à WayPulse Studio, l&#x27;iPhone lit avec sa caméra le code affiché par Studio ; l&#x27;image n&#x27;est pas gardée. Ensuite, les deux échangent directement sur votre réseau local (Wi-Fi), sans passer par Internet : l&#x27;iPhone envoie ses séances (résumé, fréquence cardiaque moyenne et maximale, tracé GPS, et la courbe de fréquence cardiaque de la séance, lue dans Apple Santé au moment de l&#x27;envoi, avec les limites de vos zones cardio pour le temps passé dans chacune) et les deux mettent à jour le calendrier (entraînements prévus, programmes). La connexion est chiffrée avec une clé propre à votre association, gardée dans le trousseau des deux appareils ; sans elle, aucun autre appareil ne peut se connecter. Sur l&#x27;iPhone, la courbe de fréquence cardiaque n&#x27;est pas copiée hors de Santé : elle est seulement jointe à l&#x27;envoi. Les séances reçues, avec cette courbe, sont gardées sur l&#x27;iPad ou le Mac (données de santé hors d&#x27;Apple Santé) ; retirer une séance de l&#x27;iPhone la retire aussi de Studio à la synchronisation suivante, et supprimer Studio efface tout ce qu&#x27;il a reçu.</p>
 <h2>iCloud</h2><p>Aucune donnée ne passe aujourd&#x27;hui par iCloud. Quand la synchronisation iCloud du calendrier sera activée, seuls les entraînements prévus et les programmes y passeront, dans votre espace iCloud privé, auquel le développeur n&#x27;a pas accès. Les séances et les données de santé ne passeront jamais par iCloud.</p>
 <h2>Fichiers que vous partagez</h2><p>Vous pouvez exporter une séance en GPX (tracé), vos séances en tableau CSV (dates, durées, distances, dénivelé, fréquence cardiaque, énergie) et un programme d&#x27;entraînement en fichier « .waypulseplan ». Ces fichiers ne partent que là où vous les envoyez (AirDrop, Mail, Fichiers…) ; pensez qu&#x27;un GPX ou un CSV révèle vos lieux et vos données d&#x27;effort.</p>
 <h2>Vos droits</h2><p>Le développeur ne détient aucune donnée permettant de vous identifier. Vous pouvez exporter vos séances et vos parcours, supprimer séances, parcours, cartes et entraînements prévus depuis les apps, et retirer l&#x27;association entre l&#x27;iPhone et Studio en changeant la clé ; supprimer une app efface ses données locales. Les séances enregistrées dans Apple Santé se gèrent dans l&#x27;app Santé. Pour toute question : brindlebay.support@gmail.com.</p>
